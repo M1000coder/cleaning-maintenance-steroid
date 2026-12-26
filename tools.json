@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Chemical dilution",
+    "kind": "dilution",
+    "unit": "ml"
+  },
+  {
+    "name": "Solution total volume",
+    "kind": "add",
+    "unit": "L"
+  },
+  {
+    "name": "Area cleaned per hour",
+    "kind": "rate",
+    "unit": "m\u00b2/h"
+  },
+  {
+    "name": "Job time estimate",
+    "kind": "ratio",
+    "unit": "h"
+  },
+  {
+    "name": "Cleaning quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Product cost per job",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Cloths needed",
+    "kind": "material",
+    "unit": "cloths"
+  },
+  {
+    "name": "Bin liners needed",
+    "kind": "material",
+    "unit": "liners"
+  },
+  {
+    "name": "Floor area",
+    "kind": "area",
+    "unit": "m\u00b2"
+  },
+  {
+    "name": "Carpet shampoo litres",
+    "kind": "material",
+    "unit": "L"
+  },
+  {
+    "name": "Window count time",
+    "kind": "mul",
+    "unit": "min"
+  },
+  {
+    "name": "Pressure washer water",
+    "kind": "mul",
+    "unit": "L"
+  },
+  {
+    "name": "Maintenance visits yearly",
+    "kind": "mul",
+    "unit": "visits"
+  },
+  {
+    "name": "Call-out margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price per m\u00b2",
+    "kind": "ratio",
+    "unit": "\u20ac/m\u00b2"
+  },
+  {
+    "name": "Break-even jobs",
+    "kind": "breakEven",
+    "unit": "jobs"
+  },
+  {
+    "name": "Stock days remaining",
+    "kind": "ratio",
+    "unit": "days"
+  },
+  {
+    "name": "Team productivity",
+    "kind": "ratio",
+    "unit": "m\u00b2/person"
+  },
+  {
+    "name": "Waste bags volume",
+    "kind": "volume",
+    "unit": "L"
+  },
+  {
+    "name": "Monthly contract value",
+    "kind": "mul",
+    "unit": "\u20ac"
+  }
+]
